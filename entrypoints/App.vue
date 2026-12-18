@@ -84,116 +84,116 @@
 
               <div class="group-line">外观设置</div>
               <!-- 简洁模式 -->
-              <MenuSimpleMode :sort="1" v-model="settingData.checked0" v-show="matchesSearch('简洁模式')"/>
+              <MenuSimpleMode :sort="1" v-model="settingData.checked0" v-setting-search="[searchQuery, '简洁模式']"/>
               <!-- 浏览器边缘触发设置按钮的范围 -->
-              <MenuControlHeight :sort="1.0" v-model="settingData.checked01" v-show="matchesSearch('按钮区域触发高度')"/>
+              <MenuControlHeight :sort="1.0" v-model="settingData.checked01" v-setting-search="[searchQuery, '按钮区域触发高度']"/>
               <!-- 智能限制楼层高度 -->
-              <MenuFloorHeight :sort="2" v-model="settingData.checked10" v-show="matchesSearch('智能限制楼层高度')"/>
+              <MenuFloorHeight :sort="2" v-model="settingData.checked10" v-setting-search="[searchQuery, '智能限制楼层高度']"/>
               <!-- 中英文混排优化显示 -->
-              <MenuPangu :sort="3" v-model="settingData.checked11" v-show="matchesSearch('中英文混排优化显示')"/>
+              <MenuPangu :sort="3" v-model="settingData.checked11" v-setting-search="[searchQuery, '中英文混排优化显示']"/>
               <!-- 隐藏话题详情顶部大标题 -->
-              <MenuHidetopicdetailtitle :sort="4" v-model="settingData.checked6" v-show="matchesSearch('隐藏话题详情顶部大标题')"/>
+              <MenuHidetopicdetailtitle :sort="4" v-model="settingData.checked6" v-setting-search="[searchQuery, '隐藏话题详情顶部大标题']"/>
               <!-- 只看自己签名 -->
-              <MenuLookmeSign :sort="5" v-model="settingData.checked15" v-show="matchesSearch('只看自己签名')"/>
+              <MenuLookmeSign :sort="5" v-model="settingData.checked15" v-setting-search="[searchQuery, '只看自己签名']"/>
               <!-- 切换论坛表情风格 -->
-              <MenureplaceEmojiStyle :sort="6" v-model="settingData.checked17" v-show="matchesSearch('切换论坛表情风格')"/>
+              <MenureplaceEmojiStyle :sort="6" v-model="settingData.checked17" v-setting-search="[searchQuery, '切换论坛表情风格']"/>
               <!-- 开启列表页导航栏浮动 -->
-              <MenuStickyNav :sort="7" v-model="settingData.checked20" v-show="matchesSearch('列表页导航栏浮动')"/>
+              <MenuStickyNav :sort="7" v-model="settingData.checked20" v-setting-search="[searchQuery, '列表页导航栏浮动']"/>
               <!-- 自动切换黑夜模式 -->
-              <MenuAutoDark :sort="8" v-model="settingData.checked27" v-show="matchesSearch('自动切换黑夜模式')"/>
+              <MenuAutoDark :sort="8" v-model="settingData.checked27" v-setting-search="[searchQuery, '自动切换黑夜模式']"/>
               <!-- 是否移除话题上的头像 (减少网络请求) -->
-              <MenuRemovePostAvatar :sort="9" v-model="settingData.removePostavatarData" v-show="matchesSearch('移除话题上的头像')"/>
+              <MenuRemovePostAvatar :sort="9" v-model="settingData.removePostavatarData" v-setting-search="[searchQuery, '移除话题上的头像']"/>
               <!-- 隐藏新消息小蓝点（除帖子未读小蓝点） -->
-              <MenuHideNewBluedot :sort="10" v-model="settingData.checked37" v-show="matchesSearch('隐藏新消息小蓝点')"/>
+              <MenuHideNewBluedot :sort="10" v-model="settingData.checked37" v-setting-search="[searchQuery, '隐藏新消息小蓝点']"/>
               <!-- gif 头像转静态图片 -->
-              <MenuGifToPng :sort="11" v-model="settingData.checked38" v-show="matchesSearch('gif 头像转静态图片')"/>
+              <MenuGifToPng :sort="11" v-model="settingData.checked38" v-setting-search="[searchQuery, 'gif 头像转静态图片']"/>
               <!-- 是否美化过长的昵称 -->
-              <MenuUsernameLength :sort="12" v-model="settingData.checked45" v-show="matchesSearch('美化过长的昵称')"/>
+              <MenuUsernameLength :sort="12" v-model="settingData.checked45" v-setting-search="[searchQuery, '美化过长的昵称']"/>
               <!-- 是否开启超长显示器宽度优化 -->
-              <MenuMonitorWidthOptimization :sort="13" v-model="settingData.checked46" v-show="matchesSearch('超长显示器宽度优化')"/>
+              <MenuMonitorWidthOptimization :sort="13" v-model="settingData.checked46" v-setting-search="[searchQuery, '超长显示器宽度优化']"/>
               <!-- 类别页优化 banner 显示 -->
-              <MenuCatePageOptimizeBanner :sort="14" v-model="settingData.checked47" v-show="matchesSearch('类别页优化 banner 显示')"/>
+              <MenuCatePageOptimizeBanner :sort="14" v-model="settingData.checked47" v-setting-search="[searchQuery, '类别页优化 banner 显示']"/>
               <!-- 是否自动隐藏"福利羊毛"中已领完的帖子 -->
-              <MenuHideWelfareDone :sort="15" v-model="settingData.checked42" v-show="matchesSearch('隐藏福利羊毛中已领完的帖子')"/>
+              <MenuHideWelfareDone :sort="15" v-model="settingData.checked42" v-setting-search="[searchQuery, '隐藏福利羊毛中已领完的帖子']"/>
               <!-- 是否自动加载新话题 -->
-              <MenuAutoLoadTopic :sort="16" v-model="settingData.checked55" v-show="matchesSearch('是否自动加载新话题')"/>
+              <MenuAutoLoadTopic :sort="16" v-model="settingData.checked55" v-setting-search="[searchQuery, '是否自动加载新话题']"/>
 
               <div class="group-line">功能点设置</div>
               <!-- 新标签页打开 -->
-              <MenuOpenpostblank :sort="1" v-model="settingData.checked1" v-show="matchesSearch('新标签页打开')"/>
+              <MenuOpenpostblank :sort="1" v-model="settingData.checked1" v-setting-search="[searchQuery, '新标签页打开']"/>
               <!-- 话题列表显示创建时间 -->
-              <MenuShowcreatetime :sort="2" v-model="settingData.checked4" v-show="matchesSearch('话题列表显示创建时间')"/>
-              <MenuShowcreatetime1 :sort="3" v-model="settingData.checked41" v-show="matchesSearch('话题列表显示创建时间')"/>
+              <MenuShowcreatetime :sort="2" v-model="settingData.checked4" v-setting-search="[searchQuery, '话题列表显示创建时间']"/>
+              <MenuShowcreatetime1 :sort="3" v-model="settingData.checked41" v-setting-search="[searchQuery, '话题列表显示创建时间']"/>
               <!-- 显示楼层数 -->
-              <MenuShowfloors :sort="4" v-model="settingData.checked5" v-show="matchesSearch('显示楼层数')"/>
+              <MenuShowfloors :sort="4" v-model="settingData.checked5" v-setting-search="[searchQuery, '显示楼层数']"/>
               <!-- 新话题提醒 -->
-              <MenuNewtopicreminder :sort="5" v-model="settingData.checked2" v-show="matchesSearch('新话题提醒')"/>
+              <MenuNewtopicreminder :sort="5" v-model="settingData.checked2" v-setting-search="[searchQuery, '新话题提醒']"/>
               <!-- 自动展开回复 -->
-              <MenuAutoexpandreply :sort="6" v-model="settingData.checked3" v-show="matchesSearch('自动展开回复')"/>
+              <MenuAutoexpandreply :sort="6" v-model="settingData.checked3" v-setting-search="[searchQuery, '自动展开回复']"/>
               <!-- 禁用视频自动播放 -->
-              <MenuDisableAutoplay :sort="7" v-model="settingData.checked24" v-show="matchesSearch('禁用视频自动播放')"/>
+              <MenuDisableAutoplay :sort="7" v-model="settingData.checked24" v-setting-search="[searchQuery, '禁用视频自动播放']"/>
               <!-- 是否显示快捷点赞主题按钮 -->
-              <MenuQuickLikeTopic :sort="8" v-model="settingData.checked35" v-show="matchesSearch('快捷点赞主题按钮')"/>
+              <MenuQuickLikeTopic :sort="8" v-model="settingData.checked35" v-setting-search="[searchQuery, '快捷点赞主题按钮']"/>
               <!-- 楼主头衔显示 -->
-              <MenuTopicOwnerBadge :sort="9" v-model="settingData.checked49" v-show="matchesSearch('楼主头衔显示')"/>
+              <MenuTopicOwnerBadge :sort="9" v-model="settingData.checked49" v-setting-search="[searchQuery, '楼主头衔显示']"/>
               <!-- 话题始终打开 1 楼 -->
-              <MenuAlwaysFirstPost :sort="10" v-model="settingData.checked50" v-show="matchesSearch('话题始终打开1楼')"/>
+              <MenuAlwaysFirstPost :sort="10" v-model="settingData.checked50" v-setting-search="[searchQuery, '话题始终打开1楼']"/>
               <!-- 消息通知仅显示未读 -->
-              <MenuShowUnread :sort="11" v-model="settingData.checked13" v-show="matchesSearch('消息通知仅显示未读')"/>
+              <MenuShowUnread :sort="11" v-model="settingData.checked13" v-setting-search="[searchQuery, '消息通知仅显示未读']"/>
               <!-- 是否屏蔽模糊文字 -->
-              <MenuFilterText :sort="12" v-model="settingData.checked14" v-show="matchesSearch('屏蔽模糊文字')"/>
+              <MenuFilterText :sort="12" v-model="settingData.checked14" v-setting-search="[searchQuery, '屏蔽模糊文字']"/>
               <!-- 禁用选中文字分享功能 -->
-              <MenuSelectedShare :sort="13" v-model="settingData.checked23" v-show="matchesSearch('禁用选中文字分享功能')"/>
+              <MenuSelectedShare :sort="13" v-model="settingData.checked23" v-setting-search="[searchQuery, '禁用选中文字分享功能']"/>
               <!-- 查看话题内自己回复的楼层数（抽奖贴适用） -->
-              <MenuViewOwnReply :sort="14" v-model="settingData.checked44" v-show="matchesSearch('查看话题内自己回复的楼层数')"/>
+              <MenuViewOwnReply :sort="14" v-model="settingData.checked44" v-setting-search="[searchQuery, '查看话题内自己回复的楼层数']"/>
               <!-- 是否自动打开外链（请谨慎操作，避免打开恶意链接） -->
-              <MenuAutoOpenLink :sort="15" v-model="settingData.checked58" v-show="matchesSearch('自动打开外链')"/>
+              <MenuAutoOpenLink :sort="15" v-model="settingData.checked58" v-setting-search="[searchQuery, '自动打开外链']"/>
 
               <div class="group-line">编辑器设置</div>
               <!-- 编辑器切换 ja 字体 -->
-              <MenuEditorJa :sort="1" v-model="settingData.checked19" v-show="matchesSearch('编辑器切换 ja 字体')"/>
+              <MenuEditorJa :sort="1" v-model="settingData.checked19" v-setting-search="[searchQuery, '编辑器切换 ja 字体']"/>
               <!-- 是否隐藏输入框提示文字 -->
-              <MenuHiddenPlaceholder :sort="2" v-model="settingData.checked28" v-show="matchesSearch('隐藏输入框提示文字')"/>
+              <MenuHiddenPlaceholder :sort="2" v-model="settingData.checked28" v-setting-search="[searchQuery, '隐藏输入框提示文字']"/>
               <!-- 是否显示 Neo 表情包 -->
-              <MenuShowNeoEmoji :sort="3" v-model="settingData.checked51" v-show="matchesSearch('Neo表情包')"/>
+              <MenuShowNeoEmoji :sort="3" v-model="settingData.checked51" v-setting-search="[searchQuery, 'Neo表情包']"/>
               <!-- 是否显示 Obsidian Callouts -->
-              <MenuObsidianCallouts :sort="4" v-model="settingData.checked57" v-show="matchesSearch('Obsidian Callouts')"/>
+              <MenuObsidianCallouts :sort="4" v-model="settingData.checked57" v-setting-search="[searchQuery, 'Obsidian Callouts']"/>
 
               <div class="group-line">外置按钮</div>
               <!-- 启用新 UI：收缩右下角按钮  -->
-              <MenuUIContractionBtn :sort="0" v-model="settingData.checked54" v-show="matchesSearch('启用新 UI：收缩右下角按钮')"/>
+              <MenuUIContractionBtn :sort="0" v-model="settingData.checked54" v-setting-search="[searchQuery, '启用新 UI：收缩右下角按钮']"/>
               <!-- 列表快速免打扰帖子 -->
-              <MenuDonotTopic :sort="1" v-model="settingData.checked26" v-show="matchesSearch('列表快速免打扰帖子')"/>
+              <MenuDonotTopic :sort="1" v-model="settingData.checked26" v-setting-search="[searchQuery, '列表快速免打扰帖子']"/>
               <!-- 列表快速添加屏蔽词 -->
-              <MenuTitleKeywordBlock :sort="1.1" v-model="settingData.titleKeywordBlock" v-show="matchesSearch('列表快速添加屏蔽词')"/>
+              <MenuTitleKeywordBlock :sort="1.1" v-model="settingData.titleKeywordBlock" v-setting-search="[searchQuery, '列表快速添加屏蔽词']"/>
               <!-- 话题预览功能 -->
-              <MenuTopicpreview1 :sort="2" v-model="settingData.checked7" v-show="matchesSearch('话题预览功能')"/>
-              <MenuTopicpreview2 :sort="2.1" v-model="settingData.checked7_1" v-show="matchesSearch('话题预览功能')"/>
-              <MenuTopicpreview3 :sort="2.2" v-model="settingData.checked7_2" v-show="matchesSearch('话题预览功能')"/>
+              <MenuTopicpreview1 :sort="2" v-model="settingData.checked7" v-setting-search="[searchQuery, '话题预览功能']"/>
+              <MenuTopicpreview2 :sort="2.1" v-model="settingData.checked7_1" v-setting-search="[searchQuery, '话题预览功能']"/>
+              <MenuTopicpreview3 :sort="2.2" v-model="settingData.checked7_2" v-setting-search="[searchQuery, '话题预览功能']"/>
               <!-- 回复悬浮按钮 -->
-              <MenuShowRepltBtn :sort="3" v-model="settingData.checked25" v-show="matchesSearch('回复悬浮按钮')"/>
+              <MenuShowRepltBtn :sort="3" v-model="settingData.checked25" v-setting-search="[searchQuery, '回复悬浮按钮']"/>
               <!-- 只看楼主按钮 -->
-              <MenuLookOP :sort="4" v-model="settingData.checked9" v-show="matchesSearch('只看楼主按钮')"/>
+              <MenuLookOP :sort="4" v-model="settingData.checked9" v-setting-search="[searchQuery, '只看楼主按钮']"/>
               <!-- 是否显示等级查询按钮 -->
-              <MenuLevelSearch :sort="5" v-model="settingData.checked12" v-show="matchesSearch('等级查询按钮')"/>
+              <MenuLevelSearch :sort="5" v-model="settingData.checked12" v-setting-search="[searchQuery, '等级查询按钮']"/>
               <!-- 是否显示返回顶部按钮 -->
-              <MenuBackToTop :sort="6" v-model="settingData.checked34" v-show="matchesSearch('返回顶部按钮')"/>
+              <MenuBackToTop :sort="6" v-model="settingData.checked34" v-setting-search="[searchQuery, '返回顶部按钮']"/>
               <!-- 添加直达一楼按钮 -->
-              <MenuBackToOneFloor :sort="6.1" v-model="settingData.checked48" v-show="matchesSearch('直达一楼按钮')"/>
+              <MenuBackToOneFloor :sort="6.1" v-model="settingData.checked48" v-setting-search="[searchQuery, '直达一楼按钮']"/>
               <!-- 是否开启话题转为图片进行分享 -->
-              <MenuTopicToImages :sort="7" v-model="settingData.checked43" v-show="matchesSearch('话题转为图片进行分享')"/>
+              <MenuTopicToImages :sort="7" v-model="settingData.checked43" v-setting-search="[searchQuery, '话题转为图片进行分享']"/>
               <!-- 是否开启论坛文章导出功能 -->
-              <MenuExportArticle :sort="8" v-model="settingData.checkedExportArticle" v-show="matchesSearch('论坛文章导出')"/>
+              <MenuExportArticle :sort="8" v-model="settingData.checkedExportArticle" v-setting-search="[searchQuery, '论坛文章导出']"/>
               <!-- 快速查看浏览历史已读列表（右下角弹窗） -->
-              <MenuViewHistoryRead :sort="9" v-model="settingData.checked56" v-show="matchesSearch('查看历史已读列表')"/>
+              <MenuViewHistoryRead :sort="9" v-model="settingData.checked56" v-setting-search="[searchQuery, '查看历史已读列表']"/>
 
               <div class="group-line">收藏功能</div>
               <!-- 是否开启收藏功能 -->
-              <MenuBookmark :sort="1" v-model="settingData.checked40" v-show="matchesSearch('收藏功能')"/>
+              <MenuBookmark :sort="1" v-model="settingData.checked40" v-setting-search="[searchQuery, '收藏功能']"/>
               <!-- 是否在右下角显示收藏按钮 -->
-              <MenuBookmarkBtn :sort="2" v-model="settingData.checked52" v-show="matchesSearch('右下角显示收藏按钮')"/>
+              <MenuBookmarkBtn :sort="2" v-model="settingData.checked52" v-setting-search="[searchQuery, '右下角显示收藏按钮']"/>
               <!-- 是否显示跳转到文件夹按钮 -->
-              <MenuBookmarkFolderBtn :sort="3" v-model="settingData.checked53" v-show="matchesSearch('右下角显示收藏按钮')"/>
+              <MenuBookmarkFolderBtn :sort="3" v-model="settingData.checked53" v-setting-search="[searchQuery, '右下角显示收藏按钮']"/>
             </div>
           </div>
           <div class="menu-body-item" v-show="activeIndex == 1">
@@ -365,6 +365,16 @@ import Setting6 from "./SettingComponents/Svg/Setting6.vue";
 import Setting7 from "./SettingComponents/Svg/Setting7.vue";
 
 export default {
+  directives: {
+    // 使用组件实际渲染的标题，保留旧搜索词作为别名。一个组件可能包含多个设置项。
+    settingSearch(el, { value: [query, alias] }) {
+      const matches = !query || alias.toLowerCase().includes(query) ||
+        Array.from(el.querySelectorAll(".tit")).some(title =>
+          title.textContent.toLowerCase().includes(query)
+        );
+      el.style.display = matches ? "" : "none";
+    },
+  },
   components: {
     Setting1,
     Setting2,
@@ -598,6 +608,11 @@ export default {
       isMenuOpen: false,
     };
   },
+  computed: {
+    searchQuery() {
+      return this.settingsSearchQuery.trim().toLowerCase();
+    },
+  },
   methods: {
     // 启用新 UI：右下角按钮收缩
     toggleMenu() {
@@ -724,13 +739,6 @@ export default {
         console.error('初始化設置失敗：', error);
         this.messageToast("初始化失敗，請重試！");
       }
-    },
-    // 搜索设置项
-    matchesSearch(settingName) {
-      if (!this.settingsSearchQuery) return true;
-
-      const query = this.settingsSearchQuery.toLowerCase();
-      return settingName.toLowerCase().includes(query);
     },
     initObserver() {
       const observer = new MutationObserver(() => {
