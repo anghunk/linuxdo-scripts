@@ -247,3 +247,29 @@ test('保存失败时不会刷新，面板保留未提交的修改', async ({ ex
 	expect(navigations).toBe(0);
 	expect((await readSettings(page)).checked1).toBe(false);
 });
+
+test('通用设置搜索匹配界面标题，并兼容原有关键词', async ({ extensionContext }) => {
+	const page = await extensionContext.newPage();
+	await seed(page, { checked0: false, checked40: true });
+	await openSettings(page);
+	const panel = page.locator('.menu-body-item').first();
+	const search = panel.getByPlaceholder('搜索设置项...');
+	const titles = panel.locator('.item .tit:visible');
+	const original = await titles.allTextContents();
+
+	for (const query of ['浏览器边缘', '  底部  ', '按钮区域触发高度']) {
+		await search.fill(query);
+		await expect(titles).toHaveCount(1);
+		await expect(titles.first()).toContainText('浏览器边缘触发按钮');
+	}
+	await search.fill('收藏夹管理');
+	await expect(titles).toHaveText([/跳转收藏夹管理页面/]);
+	await search.fill('无感收藏');
+	await expect(titles.filter({ hasText: '无感收藏' })).toBeVisible();
+	await search.fill('oBSiDIan');
+	await expect(titles).toHaveText([/Obsidian Callouts/]);
+	await search.fill('不会匹配的设置名称');
+	await expect(titles).toHaveCount(0);
+	await search.clear();
+	await expect(titles).toHaveText(original);
+});
